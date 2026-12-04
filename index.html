@@ -1,1132 +1,304 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lucas — YouTube Thumbnail &amp; Packaging Designer | AI, B2B &amp; Documentary</title>
-  <meta name="description" content="Clean, high-CTR YouTube thumbnails for AI, Tech, SaaS, B2B Finance, and Documentary channels. 24h async turnaround, mobile-verified at 168x94px, delivered with real editable .PSD layers." />
-  <meta property="og:title" content="Lucas — YouTube Thumbnail &amp; Packaging Designer" />
-  <meta property="og:description" content="High-authority YouTube packaging for AI, Tech, B2B &amp; Documentary channels. Real editable .PSD included. Verified at 168x94px." />
-  <meta property="og:image" content="https://lucasnguyen1925.github.io/thumb-studio/assets/01-ai-roadmap-2026.jpg" />
-  <meta property="og:type" content="website" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0A0D12;
-      --surface: #121721;
-      --surface-2: #171E2B;
-      --border: #1F2937;
-      --border-strong: #2E3B4E;
-      --text: #F4F6FA;
-      --muted: #94A3B8;
-      --teal: #2DD4BF;
-      --teal-dim: rgba(45, 212, 191, 0.12);
-      --amber: #F59E0B;
-      --amber-dim: rgba(245, 158, 11, 0.14);
-      --radius: 14px;
-      --max: 1180px;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas — Thumbnail &amp; Packaging</title>
+<meta name="description" content="YouTube thumbnails built for 1-second mobile readability. Six distinct channel styles, real layered .PSD, 24h async. AI &amp; Tech, B2B SaaS, Documentary.">
+<meta property="og:title" content="Lucas — Thumbnail &amp; Packaging">
+<meta property="og:description" content="Six distinct channel styles, real layered .PSD, 24h async. Paid trial $50.">
+<meta property="og:image" content="https://lucasnguyen1925.github.io/thumb-studio/assets/og-cover.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F6F2; --paper-2:#EFECE4; --white:#FFFFFF; --rule:#DDD9CE;
+    --ink:#111111; --ink-2:#57534E; --red:#C8322B;
+    --serif:'Newsreader',Georgia,serif; --sans:'Inter',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
+    --wrap:1240px; --pad:32px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  img{display:block;max-width:100%;height:auto}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+  .mono{font-family:var(--mono);font-size:13px;letter-spacing:0}
 
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      line-height: 1.55;
-      -webkit-font-smoothing: antialiased;
-    }
+  /* header */
+  header{border-bottom:1px solid var(--rule)}
+  header .wrap{display:flex;justify-content:space-between;align-items:baseline;gap:24px;height:56px;align-items:center}
+  .name{font-weight:500;font-size:15px;text-decoration:none;white-space:nowrap}
+  nav{display:flex;gap:22px;font-size:14px;color:var(--ink-2);white-space:nowrap}
+  nav a{text-decoration:none}
+  nav a:hover,.name:hover{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
 
-    a { color: inherit; text-decoration: none; }
-    img { display: block; max-width: 100%; height: auto; }
+  /* hero */
+  .hero{padding:34px 0 30px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;align-items:end;border-bottom:1px solid var(--rule)}
+  .hero h1{margin:0;font-family:var(--serif);font-weight:400;font-size:35px;line-height:1.18;letter-spacing:-.012em;max-width:820px}
+  .hero h1 em{font-style:normal;white-space:nowrap;background:linear-gradient(var(--red),var(--red)) 0 100%/100% 2px no-repeat;padding-bottom:1px}
+  .hero .proof{margin-top:16px;color:var(--ink-2)}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:15px 22px;border-radius:0;white-space:nowrap}
+  .btn:hover{background:#000;outline:2px solid var(--ink);outline-offset:2px}
 
-    .container {
-      width: 100%;
-      max-width: var(--max);
-      margin: 0 auto;
-      padding: 0 24px;
-    }
+  /* section heads */
+  section{padding:44px 0 8px}
+  .sh{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:28px}
+  .sh h2{margin:0;font-family:var(--serif);font-weight:400;font-size:30px;letter-spacing:-.01em}
+  .sh .idx{color:var(--red);margin-right:12px}
+  .sh p{margin:0;color:var(--ink-2);font-size:14px;text-align:right}
 
-    /* Navigation */
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: rgba(10, 13, 18, 0.86);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-    }
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-      gap: 16px;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      font-size: 16px;
-    }
-    .brand-mark {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      background: linear-gradient(145deg, #172131, #0C111A);
-      border: 1px solid rgba(45, 212, 191, 0.4);
-      display: grid;
-      place-items: center;
-      font-size: 13px;
-      font-weight: 800;
-      color: var(--text);
-    }
-    .brand-mark span { color: var(--teal); }
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    nav a:hover { color: var(--text); }
-    .nav-cta {
-      padding: 8px 14px;
-      border-radius: 8px;
-      background: var(--teal);
-      color: #041A18;
-      font-weight: 700;
-      font-size: 13px;
-      transition: transform 0.15s ease, opacity 0.15s ease;
-    }
-    .nav-cta:hover { opacity: 0.92; transform: translateY(-1px); color: #041A18; }
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:1fr 1fr;gap:44px 32px}
+  .piece button{all:unset;cursor:zoom-in;display:block;width:100%}
+  .piece img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;background:var(--paper-2)}
+  .piece button:focus-visible img{outline:2px solid var(--red);outline-offset:3px}
+  .cap{margin-top:12px;display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+  .cap .t{font-size:15px}
+  .cap .t b{font-weight:500}
+  .cap .l{color:var(--ink-2);white-space:nowrap}
 
-    /* Hero */
-    .hero {
-      padding: 76px 0 56px;
-      background:
-        radial-gradient(620px 300px at 14% 0%, rgba(45, 212, 191, 0.10), transparent 70%),
-        radial-gradient(540px 280px at 86% 12%, rgba(245, 158, 11, 0.07), transparent 70%);
-      border-bottom: 1px solid var(--border);
-    }
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--teal);
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      margin-bottom: 20px;
-    }
-    .eyebrow-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--teal);
-      box-shadow: 0 0 10px var(--teal);
-    }
-    h1 {
-      margin: 0 0 18px;
-      font-size: clamp(34px, 5vw, 54px);
-      font-weight: 800;
-      line-height: 1.08;
-      letter-spacing: -0.03em;
-      max-width: 820px;
-    }
-    .hero-sub {
-      margin: 0 0 28px;
-      font-size: clamp(16px, 2vw, 19px);
-      color: var(--muted);
-      max-width: 680px;
-    }
-    .hero-sub strong { color: var(--text); font-weight: 600; }
+  /* before / after */
+  .ba{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px;padding:0 0 36px;margin-bottom:36px;border-bottom:1px solid var(--rule)}
+  .ba:last-child{border-bottom:0;margin-bottom:0}
+  .cmp{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:2px;background:#ddd;touch-action:pan-y;user-select:none}
+  .cmp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;max-width:none}
+  .cmp .before{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+  .cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.15)}
+  .cmp .knob{position:absolute;top:50%;left:var(--x,50%);width:38px;height:38px;margin:-19px 0 0 -19px;background:#fff;border:1px solid var(--rule);display:grid;place-items:center;font:500 13px var(--mono);color:var(--ink)}
+  .cmp .tag{position:absolute;top:12px;font:500 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;background:rgba(17,17,17,.78);color:#fff;padding:5px 8px}
+  .cmp .tag.b{left:12px} .cmp .tag.a{right:12px}
+  .cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+  .ba h3{margin:0 0 10px;font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.2}
+  .ba h3 .mono{color:var(--red);margin-right:8px;vertical-align:2px}
+  .ba p{margin:0 0 10px;color:var(--ink-2);font-size:15px}
+  .ba p b{color:var(--ink);font-weight:500}
 
-    .hero-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 32px;
-    }
-    .pill {
-      padding: 7px 13px;
-      border-radius: 8px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      font-size: 13px;
-      color: #CBD5E1;
-      font-family: 'JetBrains Mono', monospace;
-    }
-    .pill b { color: var(--teal); font-weight: 600; }
+  /* proof */
+  .proof-grid{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:32px;align-items:start}
+  .sheet{background:var(--white);border:1px solid var(--rule);padding:10px}
+  .sheet img{width:100%}
+  pre.tree{margin:0;background:var(--white);border:1px solid var(--rule);padding:18px 18px 16px;font:400 12.5px/1.75 var(--mono);color:var(--ink);overflow-x:auto}
+  pre.tree .c{color:var(--ink-2)} pre.tree .r{color:var(--red)}
+  .note{margin:12px 0 0;color:var(--ink-2);font-size:14px}
+  .note a{text-underline-offset:3px;text-decoration-color:var(--red)}
 
-    .cta-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 12px;
-    }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 20px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 14px;
-      border: 1px solid transparent;
-      cursor: pointer;
-      transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
-    }
-    .btn:hover { transform: translateY(-1px); }
-    .btn-primary {
-      background: var(--teal);
-      color: #041B19;
-    }
-    .btn-secondary {
-      background: var(--surface);
-      border-color: var(--border-strong);
-      color: var(--text);
-    }
-    .btn-secondary:hover { border-color: var(--teal); }
-    .btn-ghost {
-      background: transparent;
-      border-color: var(--border);
-      color: var(--muted);
-    }
-    .btn-ghost:hover { color: var(--text); border-color: var(--border-strong); }
+  /* pricing */
+  .price{width:100%;border-collapse:collapse}
+  .price td{padding:20px 0;border-bottom:1px solid var(--rule);vertical-align:baseline}
+  .price tr:first-child td{border-top:1px solid var(--ink)}
+  .price .n{font-family:var(--serif);font-size:24px;width:34%}
+  .price .d{color:var(--ink-2);font-size:15px}
+  .price .p{font-family:var(--mono);font-size:16px;text-align:right;white-space:nowrap;width:18%}
+  .terms{margin:18px 0 0;color:var(--ink-2);font-size:14px;max-width:760px}
 
-    /* Sections */
-    section {
-      padding: 72px 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .section-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 18px;
-      margin-bottom: 32px;
-    }
-    .section-kicker {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--teal);
-      margin-bottom: 6px;
-    }
-    h2 {
-      margin: 0;
-      font-size: clamp(24px, 3.2vw, 34px);
-      font-weight: 800;
-      letter-spacing: -0.025em;
-    }
-    .section-desc {
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: 15px;
-      max-width: 640px;
-    }
+  footer{margin-top:72px;border-top:1px solid var(--rule)}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;height:72px;font-size:14px;color:var(--ink-2)}
+  footer .r{display:flex;gap:18px;align-items:center}
+  .btn-o{border:1px solid var(--ink);color:var(--ink);text-decoration:none;padding:9px 14px;font-weight:500;white-space:nowrap}
+  .btn-o:hover{background:var(--ink);color:#fff}
 
-    /* Filter Tabs */
-    .filter-bar {
-      display: inline-flex;
-      background: var(--surface);
-      padding: 4px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      gap: 4px;
-    }
-    .filter-btn {
-      background: transparent;
-      border: none;
-      color: var(--muted);
-      padding: 8px 14px;
-      border-radius: 7px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      font-family: inherit;
-      transition: background 0.15s ease, color 0.15s ease;
-    }
-    .filter-btn.active {
-      background: var(--surface-2);
-      color: var(--text);
-      box-shadow: inset 0 0 0 1px var(--border-strong);
-    }
+  /* lightbox */
+  dialog{border:0;padding:0;background:transparent;max-width:min(1280px,94vw);width:100%}
+  dialog::backdrop{background:rgba(247,246,242,.96)}
+  dialog img{width:100%;height:auto;box-shadow:0 1px 0 var(--rule)}
+  dialog .bar2{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0 0;color:var(--ink-2)}
+  dialog button{all:unset;cursor:pointer;color:var(--ink);font:500 13px var(--mono);border-bottom:1px solid var(--red)}
 
-    /* Portfolio Grid */
-    .grid-6 {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-    }
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      transition: transform 0.18s ease, border-color 0.18s ease;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-    }
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: var(--border-strong);
-    }
-    .card.hidden { display: none; }
-    .thumb-wrap {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: #06080C;
-      overflow: hidden;
-    }
-    .thumb-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.28s ease;
-    }
-    .card:hover .thumb-wrap img { transform: scale(1.025); }
-    .study-tag {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      background: rgba(10, 13, 18, 0.82);
-      backdrop-filter: blur(6px);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      color: #E2E8F0;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 10px;
-      font-weight: 600;
-      padding: 4px 8px;
-      border-radius: 6px;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-    }
-    .card-body {
-      padding: 16px 18px 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      flex: 1;
-    }
-    .card-meta {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-    }
-    .badge-ai { color: var(--teal); }
-    .badge-doc { color: var(--amber); }
-    .card-title {
-      margin: 0;
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--text);
-    }
-    .card-note {
-      margin: 0;
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    /* Interactive Before / After Sliders */
-    .ba-stack {
-      display: grid;
-      gap: 28px;
-    }
-    .ba-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      display: grid;
-      grid-template-columns: 1.45fr 1fr;
-      gap: 26px;
-      align-items: center;
-    }
-    .ba-slider {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      user-select: none;
-      touch-action: pan-y;
-      background: #06080C;
-      --pos: 50%;
-    }
-    .ba-slider img {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      pointer-events: none;
-    }
-    .ba-before-wrap {
-      position: absolute;
-      inset: 0;
-      clip-path: inset(0 calc(100% - var(--pos)) 0 0);
-    }
-    .ba-divider {
-      position: absolute;
-      top: 0;
-      bottom: 0;
-      left: var(--pos);
-      width: 2px;
-      background: #FFFFFF;
-      transform: translateX(-1px);
-      pointer-events: none;
-      box-shadow: 0 0 12px rgba(0, 0, 0, 0.8);
-    }
-    .ba-knob {
-      position: absolute;
-      top: 50%;
-      left: var(--pos);
-      transform: translate(-50%, -50%);
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      background: var(--bg);
-      border: 2px solid var(--teal);
-      color: var(--text);
-      display: grid;
-      place-items: center;
-      font-size: 14px;
-      font-weight: 800;
-      pointer-events: none;
-      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
-    }
-    .ba-slider.doc-accent .ba-knob { border-color: var(--amber); }
-    .ba-label {
-      position: absolute;
-      top: 12px;
-      padding: 4px 9px;
-      border-radius: 6px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 600;
-      background: rgba(10, 13, 18, 0.84);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      pointer-events: none;
-    }
-    .ba-label.left { left: 12px; color: #FCA5A5; }
-    .ba-label.right { right: 12px; color: var(--teal); }
-    .ba-slider.doc-accent .ba-label.right { color: var(--amber); }
-    .ba-range {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      margin: 0;
-      opacity: 0;
-      cursor: ew-resize;
-      z-index: 4;
-    }
-
-    .ba-info h3 {
-      margin: 6px 0 10px;
-      font-size: 20px;
-      font-weight: 700;
-      letter-spacing: -0.015em;
-    }
-    .ba-points {
-      margin: 14px 0 0;
-      padding: 0;
-      list-style: none;
-      display: grid;
-      gap: 12px;
-    }
-    .ba-points li {
-      position: relative;
-      padding-left: 20px;
-      font-size: 14px;
-      color: #CBD5E1;
-    }
-    .ba-points li::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 8px;
-      width: 8px;
-      height: 8px;
-      border-radius: 2px;
-      background: var(--teal);
-    }
-    .ba-card.doc-card .ba-points li::before { background: var(--amber); }
-    .ba-hint {
-      margin-top: 16px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      color: var(--muted);
-    }
-
-    /* Proof of Craft */
-    .proof-grid {
-      display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 24px;
-      align-items: start;
-    }
-    .proof-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-    }
-    .proof-box h3 {
-      margin: 0 0 6px;
-      font-size: 18px;
-      font-weight: 700;
-    }
-    .proof-box p {
-      margin: 0 0 16px;
-      font-size: 14px;
-      color: var(--muted);
-    }
-    .sheet-preview {
-      border-radius: 10px;
-      overflow: hidden;
-      border: 1px solid var(--border-strong);
-      cursor: zoom-in;
-      background: #181818;
-    }
-    .psd-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-    }
-    .psd-table th, .psd-table td {
-      text-align: left;
-      padding: 9px 10px;
-      border-bottom: 1px solid var(--border);
-    }
-    .psd-table th {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-    }
-    .psd-table tr:last-child td { border-bottom: none; }
-    .type-pill {
-      display: inline-block;
-      padding: 2px 7px;
-      border-radius: 5px;
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 600;
-    }
-    .type-pill.text {
-      background: var(--teal-dim);
-      color: var(--teal);
-      border: 1px solid rgba(45, 212, 191, 0.35);
-    }
-    .type-pill.pixel {
-      background: rgba(148, 163, 184, 0.12);
-      color: #CBD5E1;
-      border: 1px solid rgba(148, 163, 184, 0.2);
-    }
-    .psd-verify {
-      margin-top: 14px;
-      padding: 10px 12px;
-      border-radius: 8px;
-      background: #0D141F;
-      border: 1px solid var(--border);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      color: #CBD5E1;
-    }
-    .psd-verify b { color: var(--teal); }
-
-    /* Pricing */
-    .pricing-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .price-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-    .price-card.featured {
-      border-color: rgba(45, 212, 191, 0.55);
-      background: linear-gradient(180deg, rgba(45, 212, 191, 0.07), var(--surface) 45%);
-    }
-    .price-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--teal);
-      margin-bottom: 8px;
-    }
-    .price-name {
-      margin: 0 0 8px;
-      font-size: 18px;
-      font-weight: 700;
-    }
-    .price-val {
-      font-size: 32px;
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
-    }
-    .price-val span {
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--muted);
-    }
-    .price-list {
-      margin: 0 0 20px;
-      padding: 0;
-      list-style: none;
-      display: grid;
-      gap: 8px;
-      font-size: 13px;
-      color: #CBD5E1;
-    }
-    .price-list li::before {
-      content: "✓ ";
-      color: var(--teal);
-      font-weight: 700;
-    }
-    .terms-bar {
-      margin-top: 22px;
-      padding: 16px 20px;
-      border-radius: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .terms-bar strong { color: var(--text); }
-
-    /* Footer */
-    footer {
-      padding: 36px 0 48px;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .footer-inner {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 14px;
-    }
-
-    /* Lightbox */
-    .lightbox {
-      position: fixed;
-      inset: 0;
-      z-index: 100;
-      background: rgba(5, 7, 10, 0.92);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-    }
-    .lightbox.open { display: flex; }
-    .lightbox-inner {
-      max-width: 1120px;
-      width: 100%;
-      position: relative;
-    }
-    .lightbox-inner img {
-      width: 100%;
-      max-height: 82vh;
-      object-fit: contain;
-      border-radius: 10px;
-      border: 1px solid var(--border-strong);
-      background: #000;
-    }
-    .lightbox-bar {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-top: 12px;
-      gap: 12px;
-      color: var(--text);
-      font-size: 14px;
-    }
-    .lightbox-close {
-      background: var(--surface);
-      border: 1px solid var(--border-strong);
-      color: var(--text);
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    @media (max-width: 980px) {
-      .grid-6 { grid-template-columns: repeat(2, 1fr); }
-      .ba-card, .proof-grid { grid-template-columns: 1fr; }
-      .pricing-grid { grid-template-columns: repeat(2, 1fr); }
-    }
-    @media (max-width: 640px) {
-      nav a:not(.nav-cta) { display: none; }
-      .grid-6, .pricing-grid { grid-template-columns: 1fr; }
-      .hero { padding: 52px 0 40px; }
-      section { padding: 52px 0; }
-    }
-  </style>
+  @media (max-width:900px){
+    :root{--pad:20px}
+    header .wrap{height:auto;padding-top:14px;padding-bottom:12px;flex-direction:column;align-items:flex-start;gap:6px}
+    nav{gap:16px;font-size:13.5px;flex-wrap:wrap;white-space:normal}
+    nav .mail{display:none}
+    .hero{grid-template-columns:1fr;gap:22px;padding:30px 0 28px}
+    .hero h1{font-size:28px;line-height:1.2}
+    .gallery{grid-template-columns:1fr;gap:32px}
+    .cap{flex-direction:column;gap:2px}
+    .sh{flex-direction:column;align-items:flex-start;gap:4px}
+    .sh h2{font-size:26px}
+    .sh p{text-align:left}
+    .ba,.proof-grid{grid-template-columns:1fr;gap:18px}
+    .price .n{font-size:20px;width:auto}
+    .price td{padding:16px 0}
+    .price .d{display:block;font-size:14px}
+    .price tr{display:grid;grid-template-columns:1fr auto;column-gap:12px}
+    .price tr td.d{grid-column:1 / -1;grid-row:2;padding-top:0;border-bottom:1px solid var(--rule)}
+    .price tr td.n,.price tr td.p{border-bottom:0;padding-bottom:4px}
+    .price tr:first-child td{border-top:0}
+    .price tr:first-child{border-top:1px solid var(--ink)}
+    footer .wrap{flex-direction:column;align-items:flex-start;justify-content:center;height:auto;padding-top:22px;padding-bottom:26px;gap:12px}
+  }
+</style>
 </head>
 <body>
 
-  <header>
-    <div class="container nav-inner">
-      <a class="brand" href="#top">
-        <div class="brand-mark">LN<span>.</span></div>
-        <span>Lucas · Thumb Studio</span>
-      </a>
-      <nav>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#before-after">Before / After</a>
-        <a href="#proof">Craft &amp; .PSD</a>
-        <a href="#pricing">Pricing</a>
-        <a class="nav-cta" href="mailto:lucasnguyen1925@gmail.com?subject=Paid%20Trial%20Thumbnail%20Inquiry">Book $50 Trial</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <!-- 1. HERO -->
-    <section class="hero">
-      <div class="container">
-        <div class="eyebrow"><span class="eyebrow-dot"></span>Available for Paid Trials &amp; Monthly Retainers</div>
-        <h1>Lucas — YouTube Thumbnail &amp; Packaging Designer</h1>
-        <p class="hero-sub">
-          Clean, high-authority thumbnails engineered for <strong>AI, Tech, SaaS, B2B Finance, and Documentary</strong> channels.
-          Zero cheap AI slop. Zero noisy clickbait. Built to read in under 1 second on mobile feeds.
-        </p>
-        <div class="hero-pills">
-          <span class="pill"><b>24h</b> Async Turnaround</span>
-          <span class="pill"><b>Real Editable</b> .PSD Included</span>
-          <span class="pill"><b>168×94px</b> Mobile Verified</span>
-          <span class="pill"><b>0</b> Meetings Needed</span>
-        </div>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="mailto:lucasnguyen1925@gmail.com?subject=YouTube%20Thumbnail%20Paid%20Trial%20(%2450)">Email lucasnguyen1925@gmail.com</a>
-          <a class="btn btn-secondary" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lucasnguyen1925@gmail.com&amp;su=YouTube%20Thumbnail%20Paid%20Trial%20(%2450)&amp;body=Hi%20Lucas%2C%0A%0AChannel%20link%3A%20%0ANext%20video%20title%3A%20%0APackage%20(Paid%20Trial%20%2450%20%2F%20A%2FB%20%2485%20%2F%203-Pack%20%24135)%3A%20">Open in Gmail Web</a>
-          <a class="btn btn-ghost" href="#portfolio">Inspect 6-Pack ↓</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- 2. 6-PIECE CORE PORTFOLIO GRID -->
-    <section id="portfolio">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">01 · Core Portfolio</div>
-            <h2>6-Piece Niche Showcase</h2>
-            <p class="section-desc">Focused exclusively on high-RPM authority channels (AI/B2B) and cinematic documentary storytelling. Click any frame for full 1280×720 resolution.</p>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter portfolio by niche">
-            <button class="filter-btn active" data-filter="all">All (6)</button>
-            <button class="filter-btn" data-filter="ai-b2b">AI &amp; B2B (4)</button>
-            <button class="filter-btn" data-filter="doc">Documentary (2)</button>
-          </div>
-        </div>
-
-        <div class="grid-6" id="portfolioGrid">
-          <article class="card" data-cat="ai-b2b" data-full="assets/01-ai-roadmap-2026.jpg" data-caption="01 · AI Roadmap 2026 — AI &amp; Tech Education (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/01-ai-roadmap-2026.jpg" alt="AI Roadmap 2026 YouTube thumbnail concept" loading="eager" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-ai">AI / Tech Education</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">AI Roadmap 2026</h3>
-              <p class="card-note">No-hype authority layout with two-tier type hierarchy and a crisp 3-node career path.</p>
-            </div>
-          </article>
-
-          <article class="card" data-cat="ai-b2b" data-full="assets/02-ai-agents-cost.jpg" data-caption="02 · 96% Cheaper AI Agents — AI/SaaS Engineering (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/02-ai-agents-cost.jpg" alt="96% Cheaper AI Agents YouTube thumbnail concept" loading="eager" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-ai">AI / SaaS Engineering</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">96% Cheaper AI Agents</h3>
-              <p class="card-note">Metric-first anchor paired with a clean $100 API → $4 Stack flow over server-room DOF.</p>
-            </div>
-          </article>
-
-          <article class="card" data-cat="ai-b2b" data-full="assets/03-b2b-saas-churn.jpg" data-caption="03 · Fix Churn in 14 Days — B2B SaaS Growth (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/03-b2b-saas-churn.jpg" alt="Fix Churn in 14 Days B2B SaaS thumbnail concept" loading="lazy" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-ai">B2B SaaS / Growth</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">Fix Churn in 14 Days</h3>
-              <p class="card-note">Executive slate-navy palette with directional lighting and a single upward retention cue.</p>
-            </div>
-          </article>
-
-          <article class="card" data-cat="ai-b2b" data-full="assets/04-b2b-finance-margin.jpg" data-caption="04 · 30% Margin Lost — B2B Finance Authority (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/04-b2b-finance-margin.jpg" alt="30% Margin Lost B2B Finance thumbnail concept" loading="lazy" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-ai">B2B Finance / CFO</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">30% Margin Lost</h3>
-              <p class="card-note">Charcoal-emerald boardroom tone with high-tension profit curve cleared above timestamp zone.</p>
-            </div>
-          </article>
-
-          <article class="card" data-cat="doc" data-full="assets/05-doc-he-lost-everything.jpg" data-caption="05 · He Lost Everything — Documentary &amp; Video Essay (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/05-doc-he-lost-everything.jpg" alt="He Lost Everything documentary thumbnail concept" loading="lazy" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-doc">Documentary / Essay</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">He Lost Everything</h3>
-              <p class="card-note">Moody night-alley bokeh, warm amber rim light, and a pure 3-word curiosity gap.</p>
-            </div>
-          </article>
-
-          <article class="card" data-cat="doc" data-full="assets/06-business-doc-collapse.jpg" data-caption="06 · The $2B Collapse — Business Documentary (Unofficial Concept Study)">
-            <div class="thumb-wrap">
-              <img src="assets/06-business-doc-collapse.jpg" alt="The $2B Collapse business documentary thumbnail concept" loading="lazy" width="1280" height="720" />
-              <span class="study-tag">Concept Study</span>
-            </div>
-            <div class="card-body">
-              <div class="card-meta"><span class="badge-doc">Business Documentary</span><span>1280×720 · .PSD</span></div>
-              <h3 class="card-title">The $2B Collapse</h3>
-              <p class="card-note">Side-lit executive silhouette against financial skyscrapers at dusk with volumetric amber key.</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. INTERACTIVE BEFORE / AFTER COMPARISONS -->
-    <section id="before-after">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">02 · Packaging Breakdown</div>
-            <h2>Interactive Before / After Redesigns</h2>
-            <p class="section-desc">Drag the handle left or right to compare common cluttered YouTube layouts against mobile-first packaging redesigns (Unofficial Concept Studies).</p>
-          </div>
-        </div>
-
-        <div class="ba-stack">
-          <!-- BA 1 -->
-          <div class="ba-card">
-            <div class="ba-slider" data-ba>
-              <img src="assets/01-ai-roadmap-2026.jpg" alt="After redesign: AI Roadmap 2026" loading="lazy" />
-              <div class="ba-before-wrap">
-                <img src="assets/before-01.jpg" alt="Before cluttered layout: AI Roadmap" loading="lazy" />
-              </div>
-              <div class="ba-divider"></div>
-              <div class="ba-knob" aria-hidden="true">↔</div>
-              <span class="ba-label left">BEFORE</span>
-              <span class="ba-label right">AFTER</span>
-              <input class="ba-range" type="range" min="0" max="100" value="48" aria-label="Slide to compare Before and After for AI Roadmap 2026" />
-            </div>
-            <div class="ba-info">
-              <span class="badge-ai" style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Case 01 · AI &amp; Tech Education</span>
-              <h3>AI Roadmap 2026 — Eliminating Mobile Text Collapse</h3>
-              <ul class="ba-points">
-                <li><strong>Cut 14 competing words down to 3 scannable anchors:</strong> Splits "AI / ROADMAP / 2026" into clear focal weights so viewers grasp the value promise in under 1 second at 168×94px.</li>
-                <li><strong>Replaced harsh 360° white halo + timestamp collision:</strong> Uses soft directional rim lighting and moves the 3-node career diagram clear of YouTube's bottom-right duration overlay.</li>
-              </ul>
-              <div class="ba-hint">UNOFFICIAL CONCEPT STUDY · DRAG HANDLE TO COMPARE</div>
-            </div>
-          </div>
-
-          <!-- BA 2 -->
-          <div class="ba-card">
-            <div class="ba-slider" data-ba>
-              <img src="assets/02-ai-agents-cost.jpg" alt="After redesign: 96% Cheaper AI Agents" loading="lazy" />
-              <div class="ba-before-wrap">
-                <img src="assets/before-02.jpg" alt="Before cluttered layout: AI Agents cost" loading="lazy" />
-              </div>
-              <div class="ba-divider"></div>
-              <div class="ba-knob" aria-hidden="true">↔</div>
-              <span class="ba-label left">BEFORE</span>
-              <span class="ba-label right">AFTER</span>
-              <input class="ba-range" type="range" min="0" max="100" value="48" aria-label="Slide to compare Before and After for 96% Cheaper AI Agents" />
-            </div>
-            <div class="ba-info">
-              <span class="badge-ai" style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Case 02 · AI / SaaS Engineering</span>
-              <h3>96% Cheaper AI Agents — Turning Clutter Into Proof</h3>
-              <ul class="ba-points">
-                <li><strong>Instant numerical hook ("96% CHEAPER"):</strong> Leads with the highest-leverage outcome instead of burying it inside a 16-word sentence fighting sharp server cables.</li>
-                <li><strong>Depth-of-field separation + visual cost delta:</strong> Blurs and grades the real server room to push the founder forward while summarizing the architecture in 3 crisp pills ($100 API → $4 STACK).</li>
-              </ul>
-              <div class="ba-hint">UNOFFICIAL CONCEPT STUDY · DRAG HANDLE TO COMPARE</div>
-            </div>
-          </div>
-
-          <!-- BA 3 -->
-          <div class="ba-card doc-card">
-            <div class="ba-slider doc-accent" data-ba>
-              <img src="assets/06-business-doc-collapse.jpg" alt="After redesign: The $2B Collapse" loading="lazy" />
-              <div class="ba-before-wrap">
-                <img src="assets/before-06.jpg" alt="Before cluttered layout: Business collapse documentary" loading="lazy" />
-              </div>
-              <div class="ba-divider"></div>
-              <div class="ba-knob" aria-hidden="true">↔</div>
-              <span class="ba-label left">BEFORE</span>
-              <span class="ba-label right">AFTER</span>
-              <input class="ba-range" type="range" min="0" max="100" value="48" aria-label="Slide to compare Before and After for The $2B Collapse" />
-            </div>
-            <div class="ba-info">
-              <span class="badge-doc" style="font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;">Case 03 · Business Documentary</span>
-              <h3>The $2B Collapse — Cinema Curiosity Gap</h3>
-              <ul class="ba-points">
-                <li><strong>Restored mystery instead of summarizing the video:</strong> Compresses a 13-word spoiler block into 3 cinematic words ("THE $2B COLLAPSE") that force the click.</li>
-                <li><strong>Matched directional lighting to subject pose:</strong> Pairs a side-lit executive portrait with a dusk financial skyline and amber volumetric light for authentic documentary polish.</li>
-              </ul>
-              <div class="ba-hint">UNOFFICIAL CONCEPT STUDY · DRAG HANDLE TO COMPARE</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. PROOF OF CRAFT -->
-    <section id="proof">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">03 · Proof of Craft</div>
-            <h2>Mobile 168×94 Verification &amp; Real Editable .PSD</h2>
-            <p class="section-desc">Every thumbnail is stress-tested at exact YouTube mobile dimensions on both Dark and Light feeds, and exported as an organized Photoshop file your team can edit in seconds.</p>
-          </div>
-        </div>
-
-        <div class="proof-grid">
-          <div class="proof-box">
-            <h3>YouTube Mobile 168×94px Contact Sheet (Dark &amp; Light)</h3>
-            <p>Exact 1× mobile feed pixels + 3× nearest-neighbor zoom verifying sub-second readability and clean bottom-right timestamp clearance. Click to inspect full size.</p>
-            <div class="sheet-preview" id="sheetTrigger" data-full="assets/contact-sheet-6pack-mobile.jpg" data-caption="6-Pack Mobile 168×94px Verification — Dark &amp; Light Feeds + 3× Pixel Zoom">
-              <img src="assets/contact-sheet-6pack-mobile.jpg" alt="YouTube Mobile 168x94 Dark and Light feed contact sheet for all 6 thumbnails" loading="lazy" />
-            </div>
-          </div>
-
-          <div class="proof-box">
-            <h3>Verified 10-Layer .PSD Structure (Live Editable Type)</h3>
-            <p>Audited directly from <code style="color:#E2E8F0">sample-layered-v2.psd</code> (1280×720, 8-bit RGB) using both <strong>ag-psd</strong> and <strong>psd-tools</strong> independent readers.</p>
-            <table class="psd-table">
-              <thead>
-                <tr>
-                  <th>#</th>
-                  <th>Layer / Group</th>
-                  <th>Kind</th>
-                  <th>Details</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td>1</td><td>Background</td><td><span class="type-pill pixel">PIXEL</span></td><td>1280×720 graded DOF photo</td></tr>
-                <tr><td>2</td><td>Hook_Graphic</td><td><span class="type-pill pixel">PIXEL</span></td><td>456×64 vector roadmap/chart</td></tr>
-                <tr><td>3</td><td>FX / FX_Shadow</td><td><span class="type-pill pixel">PIXEL</span></td><td>602×692 soft subject shadow</td></tr>
-                <tr><td>4</td><td>FX / FX_Glow</td><td><span class="type-pill pixel">PIXEL</span></td><td>917×720 directional backlight</td></tr>
-                <tr><td>5</td><td>Subject</td><td><span class="type-pill pixel">PIXEL</span></td><td>514×660 clean cutout + rim light</td></tr>
-                <tr><td>6</td><td>Text / Headline_Line1</td><td><span class="type-pill text">TYPE</span></td><td>"AI" · Montserrat-ExtraBold · 175pt</td></tr>
-                <tr><td>7</td><td>Text / Headline_Line2</td><td><span class="type-pill text">TYPE</span></td><td>"ROADMAP" · Montserrat-ExtraBold · 114pt</td></tr>
-                <tr><td>8</td><td>Text / Headline_TagBox</td><td><span class="type-pill pixel">PIXEL</span></td><td>257×89 separate pill behind text</td></tr>
-                <tr><td>9</td><td>Text / Headline_Line3</td><td><span class="type-pill text">TYPE</span></td><td>"2026" · Montserrat-ExtraBold · 86pt</td></tr>
-                <tr><td>10</td><td>Grade</td><td><span class="type-pill pixel">PIXEL</span></td><td>1280×720 subtle grain &amp; edge vignette</td></tr>
-              </tbody>
-            </table>
-            <div class="psd-verify">
-              Reader audit: <b>10 non-group layers</b> · <b>3 live editable type layers</b> · Re-composited from layers alone matches final PNG pixel-for-pixel.
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 5. TRANSPARENT PRICING & SCOPE -->
-    <section id="pricing">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <div class="section-kicker">04 · Transparent Pricing</div>
-            <h2>Simple Scope, Zero Retainer Traps</h2>
-            <p class="section-desc">Start with a single paid trial to validate CTR directly on your channel before committing to a pack or monthly retainer.</p>
-          </div>
-        </div>
-
-        <div class="pricing-grid">
-          <div class="price-card featured">
-            <div>
-              <div class="price-tag">Recommended Start</div>
-              <h3 class="price-name">Paid Trial</h3>
-              <div class="price-val">$50 <span>/ video</span></div>
-              <ul class="price-list">
-                <li>1 Final Thumbnail (1280×720, &lt;2MB)</li>
-                <li>Full editable layered .PSD included</li>
-                <li>168×94 Dark &amp; Light mobile check</li>
-                <li>Up to 2 focused revision rounds</li>
-                <li>24-hour async turnaround</li>
-              </ul>
-            </div>
-            <a class="btn btn-primary" href="mailto:lucasnguyen1925@gmail.com?subject=Paid%20Trial%20(%2450)%20-%20Thumbnail%20Order">Start $50 Trial</a>
-          </div>
-
-          <div class="price-card">
-            <div>
-              <div class="price-tag">YouTube Test &amp; Compare</div>
-              <h3 class="price-name">A/B Test Bundle</h3>
-              <div class="price-val">$85 <span>/ video</span></div>
-              <ul class="price-list">
-                <li>2 distinct visual concepts for 1 video</li>
-                <li>Both editable .PSD source files</li>
-                <li>Different hooks/angles for true A/B data</li>
-                <li>Up to 2 focused revision rounds</li>
-                <li>24-hour async turnaround</li>
-              </ul>
-            </div>
-            <a class="btn btn-secondary" href="mailto:lucasnguyen1925@gmail.com?subject=A%2FB%20Bundle%20(%2485)%20-%20Thumbnail%20Order">Book A/B Bundle</a>
-          </div>
-
-          <div class="price-card">
-            <div>
-              <div class="price-tag">Save $15 · $45 / Thumb</div>
-              <h3 class="price-name">3-Video Starter Pack</h3>
-              <div class="price-val">$135 <span>/ 3 videos</span></div>
-              <ul class="price-list">
-                <li>3 Final Thumbnails across 3 uploads</li>
-                <li>All 3 editable .PSD files included</li>
-                <li>Consistent visual identity across series</li>
-                <li>2 revision rounds per thumbnail</li>
-                <li>Flexible async schedule (valid 45 days)</li>
-              </ul>
-            </div>
-            <a class="btn btn-secondary" href="mailto:lucasnguyen1925@gmail.com?subject=3-Video%20Starter%20Pack%20(%24135)">Book 3-Video Pack</a>
-          </div>
-
-          <div class="price-card">
-            <div>
-              <div class="price-tag">Consistent Channels</div>
-              <h3 class="price-name">Monthly Retainer</h3>
-              <div class="price-val">$360–$400 <span>/ mo</span></div>
-              <ul class="price-list">
-                <li>8 Thumbnails / month ($45–$50 each)</li>
-                <li>Priority 24h async queue</li>
-                <li>All layered .PSD source files</li>
-                <li>Optional A/B hook swaps included</li>
-                <li>Dedicated async brief workflow</li>
-              </ul>
-            </div>
-            <a class="btn btn-secondary" href="mailto:lucasnguyen1925@gmail.com?subject=Monthly%20Retainer%20Inquiry">Inquire Retainer</a>
-          </div>
-        </div>
-
-        <div class="terms-bar">
-          <div><strong>Workflow:</strong> 100% async (Email / YTJobs / Notion) · Zero calls required · Up to 2 revision rounds included.</div>
-          <div><strong>Payment:</strong> Payoneer <em>Request a Payment</em> (or ACH/BACS for LLCs) &amp; PayPal Invoice · 50% upfront or 100% upon watermarked preview approval.</div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-inner">
-      <div>
-        <strong style="color:var(--text)">Lucas · YouTube Thumbnail &amp; Packaging Studio</strong> — Direct: <a href="mailto:lucasnguyen1925@gmail.com" style="color:var(--teal)">lucasnguyen1925@gmail.com</a>
-      </div>
-      <div>
-        All displayed pieces are labeled <em>Unofficial Concept Studies</em> built with Unsplash-licensed photography &amp; SIL OFL fonts.
-      </div>
-    </div>
-  </footer>
-
-  <!-- Lightbox Modal -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-resolution preview">
-    <div class="lightbox-inner">
-      <img id="lightboxImg" src="" alt="" />
-      <div class="lightbox-bar">
-        <span id="lightboxCap"></span>
-        <button class="lightbox-close" id="lightboxClose">Close (Esc)</button>
-      </div>
-    </div>
+<header>
+  <div class="wrap">
+    <a class="name" href="#top">Lucas — Thumbnail &amp; Packaging</a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a><span aria-hidden="true">·</span>
+      <a href="#before-after">Before/After</a><span aria-hidden="true">·</span>
+      <a href="#pricing">Pricing</a><span class="mail" aria-hidden="true">·</span>
+      <a class="mail" href="mailto:lucasnguyen1925@gmail.com">lucasnguyen1925@gmail.com</a>
+    </nav>
   </div>
+</header>
 
-  <script>
-    // Niche filter buttons
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    const cards = document.querySelectorAll('#portfolioGrid .card');
-    filterBtns.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterBtns.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        const f = btn.dataset.filter;
-        cards.forEach(card => {
-          card.classList.toggle('hidden', f !== 'all' && card.dataset.cat !== f);
-        });
-      });
-    });
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Clean, high-CTR YouTube thumbnails engineered for <em>1&#8209;second mobile readability</em> — 6 distinct channel styles, real layered .PSD, 24h async.</h1>
+        <div class="proof mono">AI &amp; Tech · B2B SaaS · Documentary · Zero AI Slop</div>
+      </div>
+      <a class="btn" href="mailto:lucasnguyen1925@gmail.com?subject=Paid%20Trial%20%E2%80%94%20%2450%20thumbnail&body=Channel%20link%3A%0AVideo%20title%20%2F%20topic%3A%0ADeadline%3A%0A">Book a $50 Paid Trial</a>
+    </div>
 
-    // Interactive Before/After sliders (mouse, touch, keyboard accessible)
-    document.querySelectorAll('[data-ba]').forEach(slider => {
-      const range = slider.querySelector('.ba-range');
-      const setPos = val => slider.style.setProperty('--pos', val + '%');
-      setPos(range.value);
-      range.addEventListener('input', e => setPos(e.target.value));
-    });
+    <section id="work">
+      <div class="sh"><h2><span class="idx mono">01</span>Selected work</h2><p>Six concept studies, each built in the visual language of a top channel in its niche. Not client work.</p></div>
+      <div class="gallery">
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/01-ai-light-editorial.jpg" aria-label="Open 01 full size"><img src="assets/work/01-ai-light-editorial.jpg" alt="Thumbnail: 'Stop Learning AI Wrong' in black type on a light set, presenter with flying app-tile icons" width="1280" height="720"></button>
+          <figcaption class="cap"><span class="t"><b>01 / AI Education</b> — Light Editorial (Tina Huang style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/02-saas-proof-starter.jpg" aria-label="Open 02 full size"><img src="assets/work/02-saas-proof-starter.jpg" alt="Thumbnail: '$48K /month' in yellow over a laptop showing a revenue dashboard, founder on the right" width="1280" height="720" loading="lazy"></button>
+          <figcaption class="cap"><span class="t"><b>02 / B2B SaaS</b> — Proof Shot (Starter Story style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/03-veritasium-object-essay.jpg" aria-label="Open 03 full size"><img src="assets/work/03-veritasium-object-essay.jpg" alt="Thumbnail: 'The $1B Bug.' in white serif above a CPU and a moth on matte black" width="1280" height="720" loading="lazy"></button>
+          <figcaption class="cap"><span class="t"><b>03 / Tech Essay</b> — Object Study, no face (Veritasium style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/04-colin-interview-stark.jpg" aria-label="Open 04 full size"><img src="assets/work/04-colin-interview-stark.jpg" alt="Thumbnail: 'Why VCs' with 'Passed' on a square yellow block, interview portrait with podcast mic on black" width="1280" height="720" loading="lazy"></button>
+          <figcaption class="cap"><span class="t"><b>04 / Founder Interview</b> — Stark (Colin &amp; Samir style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/05-johnny-harris-doc.jpg" aria-label="Open 05 full size"><img src="assets/work/05-johnny-harris-doc.jpg" alt="Thumbnail: documentary poster with an antique map sky, city at sunset and a portrait, titled 'The Hidden Empire, Episode 1'" width="1280" height="720" loading="lazy"></button>
+          <figcaption class="cap"><span class="t"><b>05 / Documentary</b> — Map Poster (Johnny Harris style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+        <figure class="piece" style="margin:0">
+          <button data-full="assets/work/06-magnates-cinematic.jpg" aria-label="Open 06 full size"><img src="assets/work/06-magnates-cinematic.jpg" alt="Thumbnail: the word 'COLLAPSE' over a financial district skyline with fire and embers" width="1280" height="720" loading="lazy"></button>
+          <figcaption class="cap"><span class="t"><b>06 / Corporate Downfall</b> — Cinematic (MagnatesMedia style)</span><span class="l mono">Concept Study</span></figcaption>
+        </figure>
+      </div>
+    </section>
 
-    // Full-res Lightbox
-    const lb = document.getElementById('lightbox');
-    const lbImg = document.getElementById('lightboxImg');
-    const lbCap = document.getElementById('lightboxCap');
-    const openLightbox = (src, cap) => {
-      lbImg.src = src;
-      lbImg.alt = cap;
-      lbCap.textContent = cap;
-      lb.classList.add('open');
-    };
-    const closeLightbox = () => {
-      lb.classList.remove('open');
-      lbImg.src = '';
-    };
-    document.querySelectorAll('[data-full]').forEach(el => {
-      el.addEventListener('click', () => openLightbox(el.dataset.full, el.dataset.caption));
-    });
-    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
-    lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
-  </script>
+    <section id="before-after">
+      <div class="sh"><h2><span class="idx mono">02</span>Before / After</h2><p>Drag the divider. Left is my earlier template version, right is the rebuild.</p></div>
+
+      <div class="ba">
+        <div class="cmp" style="--x:50%">
+          <img src="assets/work/01-ai-light-editorial.jpg" alt="After: light editorial version" loading="lazy">
+          <img class="before" src="assets/ba/before-01.jpg" alt="Before: dark template version" loading="lazy">
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="bar"></div><div class="knob" aria-hidden="true">↔</div>
+          <input type="range" min="0" max="100" value="50" aria-label="Before/after divider for 01">
+        </div>
+        <div>
+          <h3><span class="mono">01</span>Dark template → light editorial</h3>
+          <p><b>Why it lost:</b> navy background, pill tag and three boxed steps — the same layout as half the AI feed, so it vanishes on scroll.</p>
+          <p><b>Why it wins:</b> a bright frame in a dark feed, one four-word promise, one red underline and a face that reacts to it.</p>
+        </div>
+      </div>
+
+      <div class="ba">
+        <div class="cmp" style="--x:50%">
+          <img src="assets/work/02-saas-proof-starter.jpg" alt="After: proof-shot version" loading="lazy">
+          <img class="before" src="assets/ba/before-02.jpg" alt="Before: diagram version" loading="lazy">
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="bar"></div><div class="knob" aria-hidden="true">↔</div>
+          <input type="range" min="0" max="100" value="50" aria-label="Before/after divider for 02">
+        </div>
+        <div>
+          <h3><span class="mono">02</span>Diagram → proof</h3>
+          <p><b>Why it lost:</b> the claim was drawn as an abstract flow chart; nothing a viewer can believe in one glance.</p>
+          <p><b>Why it wins:</b> the number, the dashboard that backs it and the founder, tied together by one hand-drawn arrow.</p>
+        </div>
+      </div>
+
+      <div class="ba">
+        <div class="cmp" style="--x:50%">
+          <img src="assets/work/05-johnny-harris-doc.jpg" alt="After: documentary poster version" loading="lazy">
+          <img class="before" src="assets/ba/before-05.jpg" alt="Before: cut-out portrait version" loading="lazy">
+          <span class="tag b">Before</span><span class="tag a">After</span>
+          <div class="bar"></div><div class="knob" aria-hidden="true">↔</div>
+          <input type="range" min="0" max="100" value="50" aria-label="Before/after divider for 05">
+        </div>
+        <div>
+          <h3><span class="mono">05</span>Sticker cut-out → film poster</h3>
+          <p><b>Why it lost:</b> hard-edged cut-out and shouting condensed caps read as a reaction video, not a documentary.</p>
+          <p><b>Why it wins:</b> map, city and portrait dissolve into one warm frame; the quiet title promises a story worth 40 minutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proof">
+      <div class="sh"><h2><span class="idx mono">03</span>Mobile check &amp; source files</h2><p>Every piece is tested at 168×94 px in dark and light feeds before it ships.</p></div>
+      <div class="proof-grid">
+        <div class="sheet"><img src="assets/contact-sheet-6pack-mobile.jpg" alt="Contact sheet: all six thumbnails at 168×94 px on YouTube dark and light feeds, plus 3× zoom" width="1600" height="734" loading="lazy"></div>
+        <div>
+<pre class="tree"><span class="c">sample-layered-v3.psd</span>
+<span class="c">1280×720 · 8-bit RGB</span>
+
+├─ Background        <span class="c">pixel</span>
+├─ Subject           <span class="c">pixel</span>
+├─ Mic               <span class="c">pixel</span>
+├─ Text/
+│  └─ Line1 <span class="r">T</span>  "Why VCs"
+├─ Highlight_Box     <span class="c">pixel</span>
+└─ Text/
+   └─ Line2 <span class="r">T</span>  "Passed"
+
+<span class="c">T = live type · Inter ExtraBold 168pt</span>
+<span class="c">read back with psd-tools 1.27</span></pre>
+          <p class="note">Each order ships as 1280×720 PNG (&lt;2 MB) plus the layered .PSD, so your editor can change a word without asking me. <a href="assets/sample-layered-v3.psd" download>Download the sample .PSD</a> (4 MB).</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="sh"><h2><span class="idx mono">04</span>Pricing</h2><p>USD · paid via Payoneer or PayPal · 24h async turnaround</p></div>
+      <table class="price">
+        <tr><td class="n">Paid Trial</td><td class="d">1 thumbnail + editable .PSD</td><td class="p">$50</td></tr>
+        <tr><td class="n">A/B Test Bundle</td><td class="d">2 distinct concepts + .PSD</td><td class="p">$85</td></tr>
+        <tr><td class="n">3-Video Starter Pack</td><td class="d">3 thumbnails + .PSD</td><td class="p">$135</td></tr>
+        <tr><td class="n">Monthly Retainer</td><td class="d">8 thumbnails / month + 24h queue</td><td class="p">$360–$400/mo</td></tr>
+      </table>
+      <p class="terms">Send your channel link, the video title and one frame grab. You get a first draft within 24 hours and two rounds of revisions. Concept studies above use licensed stock; client work uses your own footage.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Lucas · Thumbnail &amp; Packaging</span>
+    <span class="r"><a href="mailto:lucasnguyen1925@gmail.com">lucasnguyen1925@gmail.com</a><a class="btn-o" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=lucasnguyen1925@gmail.com&amp;su=Paid%20Trial%20%E2%80%94%20%2450%20thumbnail" target="_blank" rel="noopener">Open in Gmail</a></span>
+  </div>
+</footer>
+
+<dialog id="lb" aria-label="Full-size thumbnail">
+  <img alt="">
+  <div class="bar2"><span class="mono" id="lbcap"></span><button type="button" id="lbclose">Close (Esc)</button></div>
+</dialog>
+
+<script>
+  // lightbox
+  const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = document.getElementById('lbcap');
+  document.querySelectorAll('.piece button').forEach(b => b.addEventListener('click', () => {
+    lbImg.src = b.dataset.full; lbImg.alt = b.querySelector('img').alt;
+    lbCap.textContent = b.closest('figure').querySelector('.t').textContent; lb.showModal();
+  }));
+  document.getElementById('lbclose').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb || e.target === lbImg) lb.close(); });
+  // before/after sliders
+  document.querySelectorAll('.cmp').forEach(c => {
+    const r = c.querySelector('input');
+    const set = v => c.style.setProperty('--x', v + '%');
+    r.addEventListener('input', () => set(r.value));
+  });
+</script>
 </body>
 </html>
